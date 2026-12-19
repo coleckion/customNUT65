@@ -21,7 +21,7 @@
 include:
 
   - board: puhkb4/nrf52840/zmk
-    shield: customnut65
+    shield: customnut65 dongle_display
     snippet: studio-rpc-usb-uart
 
 ## To build with ZMK Studio support, uncomment the following block
