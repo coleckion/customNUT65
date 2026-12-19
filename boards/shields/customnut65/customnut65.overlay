@@ -33,11 +33,6 @@
     };
 };
 
-&ext_power {
-    control-gpios = <&gpio0 9 GPIO_ACTIVE_HIGH>;
-};
-
 &physical_layout_customnut65 {
     kscan = <&kscan0>;
 };
-
