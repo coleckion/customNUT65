@@ -19,7 +19,7 @@
                                     &kp ESC    &kp BSPC   &kp N0     &kp N9                            &kp C_VOL_UP
 &none         &kp UP     &none      &kp PG_UP  &kp ENTER  &kp SEMI   &kp O                             &kp C_PLAY_PAUSE
 &kp RIGHT     &kp DOWN   &kp LEFT   &kp PG_DN             &kp P      &kp L                             &kp C_VOL_DN
-&kp LC(C)     &kp LC(X)  &kp LC(Z)  &kp HOME              &kp RSHFT  &kp PERIOD  &mo 1      &kp RCTRL  &kp C_NEXT
+&kp LC(C)     &kp LC(X)  &kp LC(Z)  &kp HOME              &kp RSHFT  &kp PERIOD  &mo 2      &kp RCTRL  &kp C_NEXT
             >;
         };
 
