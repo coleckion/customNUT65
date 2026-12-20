@@ -1,4 +1,5 @@
 #include "customnut65.dtsi"
+#include "control_gpio_behavior.dtsi"
 
 / {
 	chosen {
@@ -60,5 +61,15 @@
         com-sequential;
         inversion-on;
         prechargep = <0x22>;
+	};
 };
+
+/ {
+    custom_gpios: custom_gpios {
+        compatible = "zmk,control-gpio";
+        led_strip_2: led_strip_2 {
+            gpios = <&gpio0 10 GPIO_ACTIVE_HIGH>;
+            starting-state-on;
+        };
+    };
 };
