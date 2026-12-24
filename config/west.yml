@@ -4,12 +4,12 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    # Additional modules containing boards/shields/custom code can be listed here as well
-    # See https://docs.zephyrproject.org/3.2.0/develop/west/manifest.html#projects
     - name: englmaxi
       url-base: https://github.com/englmaxi
     - name: awkannan
       url-base: https://github.com/awkannan
+    - name: mctechnology17
+      url-base: https://github.com/mctechnology17
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -20,5 +20,8 @@ manifest:
     - name: zmk-gpio-behavior
       remote: awkannan
       revision: main
+    - name: zmk-oled-brightness
+      remote: mctechnology17
+      revision: zmk-v0.4
   self:
     path: config
