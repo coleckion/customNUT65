@@ -7,6 +7,7 @@
 
 #define OLED_BRIGHTNESS_DOWN &ol_brts ZMK_OLED_BRIGHTNESS_DOWN 20
 #define OLED_BRIGHTNESS_UP &ol_brts ZMK_OLED_BRIGHTNESS_UP 20
+#define OLED_POWER_TOGGLE &ol_pwr ZMK_OLED_POWER_TOGGLE
 
 / {
     keymap {
@@ -45,15 +46,15 @@
         Setting {
             display-name = "Setting";
             bindings = <
-&bt BT_CLR       &bt BT_SEL 0       &bt BT_SEL 1         &bt BT_SEL 2     &bt BT_SEL 3       &trans  &trans  &trans          &trans
-&rgb_ug RGB_TOG  &rgb_ug RGB_EFF    &rgb_ug RGB_BRI      &rgb_ug RGB_BRD  &trans             &trans  &trans  &trans          &trans
-&trans           &gpc GP_TOG 0      &gpc GP_ON 0         &gpc GP_OFF 0    &trans             &trans  &trans  &trans          &trans
-&trans           OLED_BRIGHTNESS_UP OLED_BRIGHTNESS_DOWN                  &trans             &trans             &trans  &trans  &trans          &trans
-&trans           &trans             &trans               &trans           &trans             &trans  &trans  &studio_unlock  &trans  &trans
-                                                         &trans           &ext_power EP_ON   &trans  &trans                          &trans
-&trans           &trans             &trans               &trans           &ext_power EP_OFF  &trans  &trans                          &trans
-&trans           &trans             &trans               &trans                              &trans  &trans                          &trans
-&trans           &trans             &trans               &trans                              &trans  &trans  &trans          &trans  &trans
+&bt BT_CLR        &bt BT_SEL 0       &bt BT_SEL 1         &bt BT_SEL 2     &bt BT_SEL 3       &trans  &trans  &trans          &trans
+&rgb_ug RGB_TOG   &rgb_ug RGB_EFF    &rgb_ug RGB_BRI      &rgb_ug RGB_BRD  &trans             &trans  &trans  &trans          &trans
+&trans            &gpc GP_TOG 0      &gpc GP_ON 0         &gpc GP_OFF 0    &trans             &trans  &trans  &trans          &trans
+OLED_POWER_TOGGLE OLED_BRIGHTNESS_UP OLED_BRIGHTNESS_DOWN                  &trans             &trans             &trans  &trans  &trans          &trans
+&trans            &trans             &trans               &trans           &trans             &trans  &trans  &studio_unlock  &trans  &trans
+                                                          &trans           &ext_power EP_ON   &trans  &trans                          &trans
+&trans            &trans             &trans               &trans           &ext_power EP_OFF  &trans  &trans                          &trans
+&trans            &trans             &trans               &trans                              &trans  &trans                          &trans
+&trans            &trans             &trans               &trans                              &trans  &trans  &trans          &trans  &trans
             >;
         };
     };
