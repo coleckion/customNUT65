@@ -57,7 +57,7 @@
         display-offset = <0>;
         multiplex-ratio = <63>;
 		segment-remap;
-        prechargep = <0x22>;
+        prechargep = <0xF1>;
 	};
 };
 
